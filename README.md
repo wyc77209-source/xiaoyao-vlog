@@ -4,7 +4,7 @@
 
 **第一辑 · 从五秒钟到第四个月**　｜　2025.10 — 2026.12　｜　21 条 · 50:23
 
-[打开连播页](https://wyc77209-source.github.io/xiaoyao-vlog/)　 / 　[从优胜美地开始](https://wyc77209-source.github.io/xiaoyao-vlog/#02)　 / 　[整包下载](https://github.com/wyc77209-source/xiaoyao-vlog/archive/refs/heads/main.zip)
+[打开连播页](https://wyc77209-source.github.io/xiaoyao-vlog/)　 / 　[从优胜美地开始](https://wyc77209-source.github.io/xiaoyao-vlog/#02)　 / 　[整包下载](https://github.com/wyc77209-source/xiaoyao-vlog/releases/download/vol-01/Xiaoyao-Vol01.zip)
 
 去年十月，我在朋友圈留了一段五秒钟的车内画面。找出来一听，没有声音。今年九月我在房间里唱了《左转灯》，刚好可以借五秒钟，给去年的自己配个乐。
 
@@ -53,3 +53,9 @@
 下载 ZIP 后解压，打开 index.html 就能离线观看。视频保留了当时的口误、停顿和个人看法。
 
 你有没有一句话，隔了一年还会想再说一遍？欢迎在 Oasis 里告诉我。
+
+## 更新与合作
+
+[本辑下载与更新记录](https://github.com/wyc77209-source/xiaoyao-vlog/releases) · [订阅更新（Atom）](https://github.com/wyc77209-source/xiaoyao-vlog/releases.atom) · [公开合作留言](https://github.com/wyc77209-source/xiaoyao-vlog/issues/new?title=%5B%E5%90%88%E4%BD%9C%5D+%E9%A1%B9%E7%9B%AE%E5%90%8D%E7%A7%B0&body=%E8%BF%99%E6%98%AF%E5%85%AC%E5%BC%80%E7%95%99%E8%A8%80%E5%8C%BA%EF%BC%8C%E8%AF%B7%E5%8B%BF%E5%A1%AB%E5%86%99%E7%A7%81%E4%BA%BA%E7%94%B5%E8%AF%9D%E6%88%96%E5%85%B6%E4%BB%96%E6%95%8F%E6%84%9F%E4%BF%A1%E6%81%AF%E3%80%82%0A%0A%E5%93%81%E7%89%8C%E6%88%96%E5%9B%A2%E9%98%9F%E5%90%8D%E7%A7%B0%EF%BC%9A%0A%E5%90%88%E4%BD%9C%E6%83%B3%E6%B3%95%E5%92%8C%E5%B8%8C%E6%9C%9B%E6%8B%8D%E6%91%84%E7%9A%84%E5%9C%B0%E7%82%B9%EF%BC%9A%0A%E9%A2%84%E8%AE%A1%E6%A1%A3%E6%9C%9F%EF%BC%9A%0A%E5%85%AC%E5%BC%80%E5%AE%98%E7%BD%91%E6%88%96%E5%93%81%E7%89%8C%E4%B8%BB%E9%A1%B5%EF%BC%9A)
+
+欢迎聊城市影像、旅行短片和创作者联动。留言会公开展示，请只写可公开的项目简介和品牌主页。
