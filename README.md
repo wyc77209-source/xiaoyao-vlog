@@ -8,6 +8,12 @@
 
 去年十月，我在朋友圈留了一段五秒钟的车内画面。找出来一听，没有声音。今年九月我在房间里唱了《左转灯》，刚好可以借五秒钟，给去年的自己配个乐。
 
+[![鼓浪屿上空](media/route.jpg)](https://wyc77209-source.github.io/xiaoyao-vlog/#route)
+
+**[40 秒航拍特别篇 · 从厦门到纽约](https://wyc77209-source.github.io/xiaoyao-vlog/#route)**　配乐取自第 06 条里我唱的《左转灯》。
+
+[00:00 橙县海岸](https://wyc77209-source.github.io/xiaoyao-vlog/#route) → [00:08 筼筜湖](https://wyc77209-source.github.io/xiaoyao-vlog/#route-8) → [00:16 鼓浪屿](https://wyc77209-source.github.io/xiaoyao-vlog/#route-16) → [00:24 纽约街头](https://wyc77209-source.github.io/xiaoyao-vlog/#route-24) → [00:31 皇后区晨光](https://wyc77209-source.github.io/xiaoyao-vlog/#route-31)
+
 ## 观看攻略
 
 - **只留一分钟**　从 [02 的第 20 秒](https://wyc77209-source.github.io/xiaoyao-vlog/#02-20) 开始。那天我在优胜美地，背的是《沙丘》里关于恐惧的一段话。
