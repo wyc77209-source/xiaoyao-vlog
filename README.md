@@ -10,7 +10,7 @@
 
 [![鼓浪屿上空](media/route.jpg)](https://wyc77209-source.github.io/xiaoyao-vlog/#route)
 
-**[40 秒航拍特别篇 · 从厦门到纽约](https://wyc77209-source.github.io/xiaoyao-vlog/#route)**　配乐取自第 06 条里我唱的《左转灯》。
+**[40 秒航拍特别篇 · 从厦门到纽约](https://wyc77209-source.github.io/xiaoyao-vlog/#route)**　配乐选自派伟俊、mac ova seas 的原版《左转灯 (1000 Times +1)》。
 
 [00:00 橙县海岸](https://wyc77209-source.github.io/xiaoyao-vlog/#route) → [00:08 筼筜湖](https://wyc77209-source.github.io/xiaoyao-vlog/#route-8) → [00:16 鼓浪屿](https://wyc77209-source.github.io/xiaoyao-vlog/#route-16) → [00:24 纽约街头](https://wyc77209-source.github.io/xiaoyao-vlog/#route-24) → [00:31 皇后区晨光](https://wyc77209-source.github.io/xiaoyao-vlog/#route-31)
 
