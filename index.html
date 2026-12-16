@@ -13,12 +13,10 @@
 *{box-sizing:border-box}body{margin:0;background:#121413;color:#f0eee4;font:16px/1.6 system-ui,"PingFang SC",sans-serif}header,main,footer{width:min(1320px,93%);margin:auto}header,footer,.bar,.item,.nav{display:flex;align-items:center;gap:14px}header{padding:24px 0;border-bottom:1px solid #343832}header img{width:56px;height:56px;object-fit:cover;object-position:50% 20%;border-radius:50%}h1,h2,p{margin:0}h1{font-size:clamp(18px,2vw,24px)}h2{font-size:clamp(22px,2.4vw,36px);line-height:1.4;margin:.4em 0}small,.stamp,footer{color:#a7ada3;font:13px/1.6 ui-monospace,monospace}a{color:inherit;text-decoration:none}header a,.bar span:last-child{margin-left:auto}main{display:grid;grid-template-columns:minmax(0,1.86fr) minmax(340px,1fr);gap:3vw;padding:32px 0}video{width:100%;aspect-ratio:16/10;background:#060706;display:block;border-radius:8px}.bar{margin:18px 0 10px;color:#c2d8a0;font:14px ui-monospace,monospace}.nav{flex-wrap:wrap;gap:8px;margin:18px 0}p{color:#c1c6bf}button,header a{color:inherit;font:inherit;font-size:14px;border:1px solid #3d433c;background:none;padding:7px 13px;border-radius:6px;cursor:pointer}button:hover,a:hover{color:#c4eaa1;border-color:#95ae7e}button:disabled{opacity:.35;cursor:default}.active{color:#151912;background:#c2e0a3;border-color:#c2e0a3}.active:hover{color:black}.item{width:100%;text-align:left;padding:12px 6px;border:0;border-bottom:1px solid #30342f;font-size:15px;border-radius:0}.item[hidden]{display:none}.item img{width:96px;height:62px;object-fit:cover;border-radius:4px}.item span{display:block}.item[aria-current=true]{color:#c6eca3;background:#222920}.item small{font-size:12px}#list{overflow:auto;max-height:76vh;scrollbar-width:thin}#tabs{margin:0 0 12px;gap:5px}#tabs button{padding:6px 9px}footer{padding:18px 0 44px;border-top:1px solid #343832;justify-content:space-between}.nav b{font:13px monospace;color:#c2e0a3}label{font-size:14px;margin-left:auto}input{accent-color:#c2e0a3}
 @media(max-width:850px){main{grid-template-columns:1fr;padding:18px 0}header{padding:15px 0;gap:9px}header img{width:41px;height:41px}header a{font-size:12px;padding:5px 7px}header small{font-size:11px}#list{max-height:none}.item img{width:88px}footer{flex-wrap:wrap}}
 
-.outro{border-top:1px solid #343832;padding:20px 0 2px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px 16px}
+.outro{border-top:1px solid #343832;padding:20px 0 2px}
 .outro strong{font-size:clamp(17px,1.6vw,21px);line-height:1.55;font-weight:550;color:#f0eee4}
-.outro a{font-size:14px;color:#c2e0a3}
-.outro a:hover{text-decoration:underline}
 .outro[hidden]{display:none}
-aside .outro{margin-top:10px;gap:6px 16px;padding:14px 6px}
+aside .outro{margin-top:10px;padding:14px 6px}
 aside .outro strong{font-size:16px}
 header a{background:#c2e0a3;color:#121413;font-weight:600;white-space:nowrap}header a:hover{background:#e3f4d0;color:#121413}
 .links{border-top:1px solid #343832;margin:25px 0 0;padding-top:18px;display:flex;gap:14px;align-items:baseline;flex-wrap:wrap;font-size:14px}.links a{color:#c2e0a3}.links p{width:100%;font-size:13px}.links button{padding:0;border:0;color:#c2e0a3}.links input{width:100%;background:#222920;color:white;padding:10px;border:1px solid #495647}
@@ -29,7 +27,7 @@ header a{background:#c2e0a3;color:#121413;font-weight:600;white-space:nowrap}hea
 <div class="bar"><span id="stamp"></span><span id="duration"></span></div>
 <h2 id="title"></h2><p id="caption"></p><div id="points" class="nav"></div>
 <div class="nav"><button id="prev">← 上一条</button><button id="next">下一条 →</button><label><input id="auto" type="checkbox" checked> 自动连播</label></div>
-<div class="outro" id="outro" hidden><strong>反响好，下一期我出《复联》。</strong><a href="https://github.com/wyc77209-source/xiaoyao-vlog" target="_blank" rel="noopener">想看就点个 Star ↗</a></div>
+<div class="outro" id="outro" hidden><strong>反响好，下一期我出《复联》</strong></div>
 <div class="links"><button id="share" type="button">分享这一刻 ↗</button><a href="https://github.com/wyc77209-source/xiaoyao-vlog/releases" target="_blank" rel="noopener">关注更新 ↗</a><a href="https://github.com/wyc77209-source/xiaoyao-vlog/issues/new?title=%5B%E5%90%88%E4%BD%9C%5D+%E9%A1%B9%E7%9B%AE%E5%90%8D%E7%A7%B0&body=%E8%BF%99%E6%98%AF%E5%85%AC%E5%BC%80%E7%95%99%E8%A8%80%E5%8C%BA%EF%BC%8C%E8%AF%B7%E5%8B%BF%E5%A1%AB%E5%86%99%E7%A7%81%E4%BA%BA%E7%94%B5%E8%AF%9D%E6%88%96%E5%85%B6%E4%BB%96%E6%95%8F%E6%84%9F%E4%BF%A1%E6%81%AF%E3%80%82%0A%0A%E5%93%81%E7%89%8C%E6%88%96%E5%9B%A2%E9%98%9F%E5%90%8D%E7%A7%B0%EF%BC%9A%0A%E5%90%88%E4%BD%9C%E6%83%B3%E6%B3%95%E5%92%8C%E5%B8%8C%E6%9C%9B%E6%8B%8D%E6%91%84%E7%9A%84%E5%9C%B0%E7%82%B9%EF%BC%9A%0A%E9%A2%84%E8%AE%A1%E6%A1%A3%E6%9C%9F%EF%BC%9A%0A%E5%85%AC%E5%BC%80%E5%AE%98%E7%BD%91%E6%88%96%E5%93%81%E7%89%8C%E4%B8%BB%E9%A1%B5%EF%BC%9A" target="_blank" rel="noopener">公开合作留言 ↗</a>
 <input aria-label="复制视频链接" readonly hidden id="copyurl"><p>全辑 51 分 03 秒 · ZIP 约 193 MB，解压后打开 index.html 离线观看。</p></div></section><aside><div class="nav" id="tabs"></div><button id="bonus" class="item"><img src="media/route.jpg" alt=""><span><small>特别篇 · 00:40</small><span>从厦门到纽约</span></span></button><div id="list"></div></aside></main>
 <footer><span>汪逍遥的碎碎念　/　21 条影像 · 50:23　+　航拍短片 · 00:40</span><a href="https://github.com/wyc77209-source/xiaoyao-vlog">GitHub · 观看攻略 ↗</a></footer>
@@ -54,7 +52,6 @@ function select(x,t=0,play=true){
  const last=x===all[all.length-1], note=$('outro')
  if(last) $('points').parentNode.append(note)
  else $('list').after(note)
- note.hidden=!last && mode!=='全部'
  $('title').textContent=x.title;$('caption').textContent=x.desc;$('stamp').textContent=(x===route?'特别篇　':x.id+' / 21　')+x.tag+'　'+x.date;$('duration').textContent=x.time
  $('points').replaceChildren();for(let [time,label] of x.chap)btn('points','<b>'+fmt(time)+'</b>　'+label,()=>select(x,time))
  draw();let row=document.querySelector('[aria-current=true]');if(row&&innerWidth>850)$('list').scrollTop=row.offsetTop-$('list').offsetTop-80
