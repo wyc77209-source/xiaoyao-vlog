@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>看完《沙丘3》，我还在想那张脸 · 汪逍遥的碎碎念</title>
+<meta name="description" content="散场后我还在想，如果有人能变成你最爱的人，你怎么认出他？英语原声，中英字幕，含结局剧透。">
+<meta property="og:title" content="看完《沙丘3》，我还在想那张脸（含剧透）">
+<meta property="og:description" content="汪逍遥的碎碎念 · 2 分 10 秒的散场观后感，英语原声，中英字幕。">
+<meta property="og:url" content="https://wyc77209-source.github.io/xiaoyao-vlog/dune.html">
+<link rel="icon" href="avatar.jpg">
+<meta property="og:site_name" content="汪逍遥的碎碎念">
+<meta property="og:image" content="https://wyc77209-source.github.io/xiaoyao-vlog/media/dune-poster.jpg">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#121413;color:#f0eee4;font:16px/1.65 system-ui,"PingFang SC",sans-serif}header,main{width:min(92%,1020px);margin:auto}header{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #393a33;padding:20px 0}a{color:inherit;text-decoration:none;font-weight:600}small,time{font:13px ui-monospace,monospace;color:#b0b4a8}main{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;gap:6%;padding:5vh 0}video{display:block;width:100%;border-radius:9px;background:#090907;aspect-ratio:4/5;max-height:80vh}strong{font-size:14px;color:#e4ba83}h1{font-size:clamp(28px,3.5vw,42px);line-height:1.25;margin:14px 0}p{color:#cdcfc6;margin:15px 0 24px;text-wrap:pretty}nav{margin:12px 0}button{font:inherit;font-size:15px;border:none;border-bottom:1px solid #363931;background:none;color:inherit;display:flex;width:100%;gap:24px;padding:11px 0;cursor:pointer;align-items:center}button:hover,a:hover,button[aria-current=true],button[aria-current=true] time{color:#c2e0a3}
+@media(max-width:760px){main{display:block;max-width:490px;padding:16px 0 32px}video{max-height:65svh;margin-bottom:18px}header{padding:13px 0}h1 br{display:none}h1{font-size:24px}}
+</style>
+</head>
+<body>
+<header><a href="https://wyc77209-source.github.io/xiaoyao-vlog/">← 汪逍遥的碎碎念</a><time datetime="2026-12-16">2026.12.16</time></header>
+<main>
+<video controls playsinline preload="metadata" poster="media/dune-poster.jpg" src="media/dune3.mp4" aria-label="《沙丘3》散场观后感，含结局剧透"></video>
+<section>
+<strong>含结局剧透</strong>　<small>02:10 · 英语原声 / 中英字幕</small>
+<h1>看完《沙丘3》，<br>我还在想那张脸</h1>
+<p>要是有人能变成你最爱的人，连声音都一模一样，你怎么认出他？散场以后，我一直在想，保罗看得见未来，可他认得出眼前这张脸吗？</p>
+<nav aria-label="跳转到章节">
+<button data-t="0"><time>00:00</time>屠龙的少年</button>
+<button data-t="11.167"><time>00:11</time>4DX 的椅子疯了</button>
+<button data-t="34.7"><time>00:35</time>变脸者能复制记忆吗？</button>
+<button data-t="67.933"><time>01:08</time>邓肯回来了？</button>
+<button data-t="93.5"><time>01:33</time>保罗看见的未来</button>
+<button data-t="121.067"><time>02:01</time>我会直面恐惧</button>
+</nav>
+</section></main>
+<script>
+const video=document.querySelector('video'), chapters=Array.from(document.querySelectorAll('button'));
+for(const button of chapters) button.onclick=()=>{
+  video.currentTime=Number(button.dataset.t);
+  video.play().catch(()=>video.focus());
+  if (innerWidth<=760) video.scrollIntoView({block:'center'});
+};
+function mark(){
+  const active=chapters.filter(b=>Number(b.dataset.t)<=video.currentTime).pop();
+  for(const b of chapters)b.setAttribute('aria-current',String(b===active));
+}
+video.ontimeupdate=mark;mark();
+</script>
+</body></html>

@@ -2,6 +2,8 @@
 
 # 汪逍遥的碎碎念
 
+**独立短片**　[看完《沙丘3》，我还在想那张脸](https://wyc77209-source.github.io/xiaoyao-vlog/dune.html)　｜　02:10 · 英语原声，中英字幕 · 含结局剧透
+
 **第一辑 · 从五秒钟到第四个月**　｜　2025.10 — 2026.12　｜　21 条 · 50:23
 
 [打开连播页](https://wyc77209-source.github.io/xiaoyao-vlog/)　 / 　[从优胜美地开始](https://wyc77209-source.github.io/xiaoyao-vlog/#02)　 / 　[整包下载](https://github.com/wyc77209-source/xiaoyao-vlog/releases/download/vol-01/Xiaoyao-Vol01.zip)
