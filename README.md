@@ -2,7 +2,7 @@
 
 # 汪逍遥的碎碎念
 
-**最新 · 12.18**　[产品还在，入口没了](https://wyc77209-source.github.io/xiaoyao-vlog/instinct.html)　｜　01:04 · 26 秒短版与迁移率试算
+**最新 · 12.18**　[震惊！WhatsApp （Meta）封杀 Instinct](https://wyc77209-source.github.io/xiaoyao-vlog/instinct.html)　｜　60 秒口播 · 三条切片 · 播客与迁移率试算
 
 **独立短片**　[看完《沙丘3》，我还在想那张脸](https://wyc77209-source.github.io/xiaoyao-vlog/dune.html)　｜　02:10 · 英语原声，中英字幕 · 含结局剧透
 
